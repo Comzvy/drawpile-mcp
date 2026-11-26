@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.apk
+*.idsig
+*.dex
+*.class
+*.so
+*.o
+build/
+dist/
+*.ora
+*.dpcs
+*.dppr
